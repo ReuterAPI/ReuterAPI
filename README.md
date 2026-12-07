@@ -17,14 +17,3 @@ breaking saves.
 | [rojo-starter](https://github.com/ReuterAPI/rojo-starter) | a Rojo project you can clone and ship from in five minutes |
 | [bulk-rename](https://github.com/ReuterAPI/studio-plugin) | Studio plugin that renames a whole selection at once |
 | [systems-demo](https://github.com/ReuterAPI/systems-demo) | inventory, shop and daily rewards behind one server boundary |
-
-### Stack
-
-`Luau` · `Rojo` · `Selene` · `StyLua` · `GitHub Actions` · `DataStoreService` ·
-`MemoryStoreService` · `MessagingService` · `Open Cloud`
-
-### Elsewhere
-
-- Roblox: [profile link]
-- LinkedIn: [linkedin.com/in/...]
-- Open to remote contract and full-time work.
