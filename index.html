@@ -53,6 +53,7 @@ section{padding:56px 0}
 .sect-head{display:flex; align-items:baseline; gap:16px; margin-bottom:24px}
 .sect-head h2{margin:0; font-size:15px; letter-spacing:.16em; text-transform:uppercase; color:var(--dim); font-weight:600}
 .sect-head .rule{flex:1; height:1px; background:var(--line)}
+.sect-head .count{font-size:12px; color:var(--dim); letter-spacing:.1em}
 .cards{display:grid; gap:14px; grid-template-columns:repeat(2,1fr)}
 .card{
   display:block; text-decoration:none; background:var(--panel); border:1px solid var(--line);
@@ -67,7 +68,21 @@ section{padding:56px 0}
 .card:hover::after{opacity:1}
 .card h3{margin:0 0 8px; font-size:18px; letter-spacing:-.01em; font-weight:650}
 .card p{margin:0; color:var(--dim); font-size:14.5px; line-height:1.55}
-.card .lang{margin-top:16px; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-family:ui-monospace,monospace}
+.card .tags{margin-top:16px; display:flex; gap:8px; flex-wrap:wrap}
+.tag{
+  font:11px ui-monospace,monospace; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:4px 10px;
+}
+.tag.on{color:var(--accent); border-color:rgba(124,92,255,.45)}
+.log{list-style:none; margin:0; padding:0; display:grid; gap:2px}
+.log li{
+  display:grid; grid-template-columns:110px 96px 1fr; gap:18px; align-items:baseline;
+  padding:15px 2px; border-top:1px solid var(--line);
+}
+.log li:last-child{border-bottom:1px solid var(--line)}
+.log time{font:12px ui-monospace,monospace; color:var(--dim); letter-spacing:.06em}
+.log b{font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:600}
+.log span{color:#b7bed0; font-size:15px}
 .article{max-width:70ch}
 .article p{color:#b7bed0}
 .features{list-style:none; padding:0; margin:28px 0; display:grid; gap:12px}
@@ -82,6 +97,8 @@ pre{
   padding:20px 22px; overflow:auto; font:13.5px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   color:#d5dbeb;
 }
+pre.tree{line-height:1.85; color:#9aa3b8}
+pre.tree .f{color:#d5dbeb}
 code{font-family:inherit}
 .cta{display:flex; gap:12px; flex-wrap:wrap; margin:34px 0 0}
 .btn{
@@ -93,6 +110,11 @@ code{font-family:inherit}
 .btn:hover{border-color:rgba(124,92,255,.6)}
 .btn.primary{background:var(--accent); border-color:var(--accent); color:#0a0c11}
 .btn.primary:hover{background:#8d70ff}
+.pill{
+  display:inline-flex; align-items:center; gap:8px; font-size:12.5px; color:var(--dim);
+  border:1px solid var(--line); background:var(--panel); border-radius:999px; padding:6px 13px;
+}
+.pill .tick{width:7px;height:7px;border-radius:50%;background:#00e5a0}
 footer{
   border-top:1px solid var(--line); margin-top:44px; padding:26px 0 60px;
   display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;
@@ -102,6 +124,7 @@ footer a:hover{color:var(--ink)}
 @media (max-width:720px){
   .stats{grid-template-columns:repeat(2,1fr)}
   .cards{grid-template-columns:1fr}
+  .log li{grid-template-columns:1fr; gap:4px}
   header{padding-top:52px}
 }
 </style>
@@ -121,29 +144,39 @@ footer a:hover{color:var(--ink)}
   </header>
 
   <section>
-    <div class="sect-head"><h2>Public work</h2><div class="rule"></div></div>
+    <div class="sect-head"><h2>Public work</h2><div class="rule"></div><span class="count">4 repos</span></div>
     <div class="cards">
       <a class="card" href="https://reuterapi.github.io/datastore-kit/">
         <h3>datastore-kit</h3>
         <p>Player data that survives rejoins, restarts and bad releases.</p>
-        <div class="lang">luau</div>
+        <div class="tags"><span class="tag on">ci green</span><span class="tag">v0.1.0</span><span class="tag">luau</span></div>
       </a>
       <a class="card" href="https://reuterapi.github.io/rojo-starter/">
         <h3>rojo-starter</h3>
         <p>A Rojo project you can clone and ship from in five minutes.</p>
-        <div class="lang">bash</div>
+        <div class="tags"><span class="tag on">ci green</span><span class="tag">v0.1.0</span><span class="tag">bash</span></div>
       </a>
       <a class="card" href="https://reuterapi.github.io/bulk-rename/">
         <h3>Bulk Rename</h3>
         <p>Renames every selected instance in one action.</p>
-        <div class="lang">text</div>
+        <div class="tags"><span class="tag on">ci green</span><span class="tag">v0.1.0</span><span class="tag">text</span></div>
       </a>
       <a class="card" href="https://reuterapi.github.io/systems-demo/">
         <h3>systems-demo</h3>
         <p>Inventory, shop and daily rewards behind one server boundary.</p>
-        <div class="lang">luau</div>
+        <div class="tags"><span class="tag on">ci green</span><span class="tag">v0.1.0</span><span class="tag">luau</span></div>
       </a>
     </div>
+  </section>
+
+  <section>
+    <div class="sect-head"><h2>Work log</h2><div class="rule"></div><span class="count">updated 10 Dec 2026</span></div>
+    <ul class="log">
+        <li><time>2026-12-10</time><b>Pages</b><span>Landing page and four project sites live on GitHub Pages, each one a single self-contained file.</span></li>
+        <li><time>2026-12-09</time><b>v0.1.0</b><span>All four repos tagged and released with build artifacts: DataStoreKit.rbxm, BulkRename.rbxm, and two place files. CI green on every push.</span></li>
+        <li><time>2026-12-09</time><b>Triage</b><span>Issue templates across the four repos, and the first real reports written against bulk-rename.</span></li>
+        <li><time>2026-12-07</time><b>Plumbing</b><span>CI, Dependabot and a tag-driven release workflow on each repo, so a tag builds the artifact and publishes it.</span></li>
+    </ul>
   </section>
 
   <section>
