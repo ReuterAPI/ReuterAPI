@@ -27,6 +27,8 @@ suites (`tests/run.luau`) that run in CI.
 
 ### Recent work
 
+- **11 Dec** — Static analysis wired into the editor for a 794-file Luau codebase: a signal
+  map, a require graph with cycle detection, a risk scan and a frame-budget report.
 - **10 Dec** — Pages live: a landing page and four project sites, each one a
   self-contained file with no build step.
 - **9 Dec** — `v0.1.0` on all four repos, released with build artifacts. Issue
@@ -40,3 +42,4 @@ suites (`tests/run.luau`) that run in CI.
 The rule I build around: the client is a hostile machine. It sends an item id and
 nothing else — no prices, no quantities, no "I own this". The server re-derives every
 decision from its own state and answers with `(ok, payload)`.
+
