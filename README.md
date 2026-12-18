@@ -15,5 +15,6 @@ Small site: [reuterapi.github.io/ReuterAPI](https://reuterapi.github.io/ReuterAP
 
 ## Now
 
-Backend and tooling in Luau for Roblox, and PE parsing in Python on the side. Everything public here is small on purpose.
+Backend and tooling in Luau for Roblox, and PE parsing in Python on the side.
+
 
